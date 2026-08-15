@@ -53,7 +53,7 @@ Detailed data analysis, visualizations, model implementation, and results are av
 
 **Industrial Training:** IBM
 **Project Type:** Mini Project
-**Domain:** Data Analysis & Machine Learning
+**Domain:** Artificial intelligence & Machine Learning
 
 ## 👩‍💻 Author
 
